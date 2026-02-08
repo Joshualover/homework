@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "workspace": {
+    "name": "homework",
+    "createdAt": 1770525984753,
+    "preset": "starter"
+  },
+  "authorizedRoots": [
+    "D:\\github\\homework"
+  ]
+}

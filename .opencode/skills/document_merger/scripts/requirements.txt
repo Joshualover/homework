@@ -1,0 +1,14 @@
+# 文档拼接技能依赖包
+# Document Merger Skill Dependencies
+
+# Word文档处理
+python-docx>=0.8.11
+
+# PDF文档处理
+pypdf>=3.17.0
+
+# PDF转Word（可选，用于混合格式合并）
+pdf2docx>=0.5.6
+
+# 进度条显示
+tqdm>=4.65.0
